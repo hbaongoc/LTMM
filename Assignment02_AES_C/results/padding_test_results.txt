@@ -1,0 +1,172 @@
+﻿================================
+PKCS#7 PADDING TEST
+================================
+
+================================
+INPUT LENGTH: 0 bytes
+================================
+Original: 
+Padding length: 16
+Padded length: 16
+Padded data: 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 
+Padding: PASS
+Recovered: 
+Unpadding: PASS
+
+================================
+INPUT LENGTH: 1 bytes
+================================
+Original: 41 
+Padding length: 15
+Padded length: 16
+Padded data: 41 0F 0F 0F 0F 0F 0F 0F 0F 0F 0F 0F 0F 0F 0F 0F 
+Padding: PASS
+Recovered: 41 
+Unpadding: PASS
+
+================================
+INPUT LENGTH: 5 bytes
+================================
+Original: 41 42 43 44 45 
+Padding length: 11
+Padded length: 16
+Padded data: 41 42 43 44 45 0B 0B 0B 0B 0B 0B 0B 0B 0B 0B 0B 
+Padding: PASS
+Recovered: 41 42 43 44 45 
+Unpadding: PASS
+
+================================
+INPUT LENGTH: 10 bytes
+================================
+Original: 41 42 43 44 45 46 47 48 49 4A 
+Padding length: 6
+Padded length: 16
+Padded data: 41 42 43 44 45 46 47 48 49 4A 06 06 06 06 06 06 
+Padding: PASS
+Recovered: 41 42 43 44 45 46 47 48 49 4A 
+Unpadding: PASS
+
+================================
+INPUT LENGTH: 15 bytes
+================================
+Original: 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 
+Padding length: 1
+Padded length: 16
+Padded data: 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 01 
+Padding: PASS
+Recovered: 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 
+Unpadding: PASS
+
+================================
+INPUT LENGTH: 16 bytes
+================================
+Original: 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 
+Padding length: 16
+Padded length: 32
+Padded data: 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 
+Padding: PASS
+Recovered: 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 
+Unpadding: PASS
+
+================================
+INPUT LENGTH: 17 bytes
+================================
+Original: 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 51 
+Padding length: 15
+Padded length: 32
+Padded data: 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 51 0F 0F 0F 0F 0F 0F 0F 0F 0F 0F 0F 0F 0F 0F 0F 
+Padding: PASS
+Recovered: 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 51 
+Unpadding: PASS
+
+================================
+INPUT LENGTH: 20 bytes
+================================
+Original: 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 51 52 53 54 
+Padding length: 12
+Padded length: 32
+Padded data: 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 51 52 53 54 0C 0C 0C 0C 0C 0C 0C 0C 0C 0C 0C 0C 
+Padding: PASS
+Recovered: 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 51 52 53 54 
+Unpadding: PASS
+
+================================
+INPUT LENGTH: 31 bytes
+================================
+Original: 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 51 52 53 54 55 56 57 58 59 5A 41 42 43 44 45 
+Padding length: 1
+Padded length: 32
+Padded data: 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 51 52 53 54 55 56 57 58 59 5A 41 42 43 44 45 01 
+Padding: PASS
+Recovered: 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 51 52 53 54 55 56 57 58 59 5A 41 42 43 44 45 
+Unpadding: PASS
+
+================================
+INPUT LENGTH: 32 bytes
+================================
+Original: 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 51 52 53 54 55 56 57 58 59 5A 41 42 43 44 45 46 
+Padding length: 16
+Padded length: 48
+Padded data: 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 51 52 53 54 55 56 57 58 59 5A 41 42 43 44 45 46 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 
+Padding: PASS
+Recovered: 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 51 52 53 54 55 56 57 58 59 5A 41 42 43 44 45 46 
+Unpadding: PASS
+
+================================
+INPUT LENGTH: 33 bytes
+================================
+Original: 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 51 52 53 54 55 56 57 58 59 5A 41 42 43 44 45 46 47 
+Padding length: 15
+Padded length: 48
+Padded data: 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 51 52 53 54 55 56 57 58 59 5A 41 42 43 44 45 46 47 0F 0F 0F 0F 0F 0F 0F 0F 0F 0F 0F 0F 0F 0F 0F 
+Padding: PASS
+Recovered: 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 51 52 53 54 55 56 57 58 59 5A 41 42 43 44 45 46 47 
+Unpadding: PASS
+
+================================
+INPUT LENGTH: 48 bytes
+================================
+Original: 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 51 52 53 54 55 56 57 58 59 5A 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 51 52 53 54 55 56 
+Padding length: 16
+Padded length: 64
+Padded data: 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 51 52 53 54 55 56 57 58 59 5A 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 51 52 53 54 55 56 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 
+Padding: PASS
+Recovered: 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 51 52 53 54 55 56 57 58 59 5A 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 51 52 53 54 55 56 
+Unpadding: PASS
+
+================================
+INPUT LENGTH: 63 bytes
+================================
+Original: 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 51 52 53 54 55 56 57 58 59 5A 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 51 52 53 54 55 56 57 58 59 5A 41 42 43 44 45 46 47 48 49 4A 4B 
+Padding length: 1
+Padded length: 64
+Padded data: 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 51 52 53 54 55 56 57 58 59 5A 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 51 52 53 54 55 56 57 58 59 5A 41 42 43 44 45 46 47 48 49 4A 4B 01 
+Padding: PASS
+Recovered: 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 51 52 53 54 55 56 57 58 59 5A 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 51 52 53 54 55 56 57 58 59 5A 41 42 43 44 45 46 47 48 49 4A 4B 
+Unpadding: PASS
+
+================================
+INPUT LENGTH: 64 bytes
+================================
+Original: 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 51 52 53 54 55 56 57 58 59 5A 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 51 52 53 54 55 56 57 58 59 5A 41 42 43 44 45 46 47 48 49 4A 4B 4C 
+Padding length: 16
+Padded length: 80
+Padded data: 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 51 52 53 54 55 56 57 58 59 5A 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 51 52 53 54 55 56 57 58 59 5A 41 42 43 44 45 46 47 48 49 4A 4B 4C 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 
+Padding: PASS
+Recovered: 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 51 52 53 54 55 56 57 58 59 5A 41 42 43 44 45 46 47 48 49 4A 4B 4C 4D 4E 4F 50 51 52 53 54 55 56 57 58 59 5A 41 42 43 44 45 46 47 48 49 4A 4B 4C 
+Unpadding: PASS
+
+================================
+INVALID PADDING TESTS
+================================
+Padding value 00: PASS
+Padding value greater than 16: PASS
+Inconsistent padding bytes: PASS
+Invalid block length: PASS
+Empty padded input: PASS
+Insufficient output capacity: PASS
+Length overflow: PASS
+
+================================
+ALL PKCS#7 PADDING TESTS PASSED
+================================

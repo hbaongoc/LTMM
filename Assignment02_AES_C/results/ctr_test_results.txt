@@ -1,0 +1,3022 @@
+﻿================================
+TEST 1: COUNTER INCREMENT
+================================
+Before: F0F1F2F3F4F5F6F7F8F9FAFBFCFDFEFF
+After: F0F1F2F3F4F5F6F7F8F9FAFBFCFDFF00
+Counter Increment: PASS
+
+================================
+TEST 2: KEYSTREAM VERIFICATION
+================================
+Expected: EC8CDF7398607CB0F2D21675EA9EA1E4
+Actual: EC8CDF7398607CB0F2D21675EA9EA1E4
+Keystream Verification: PASS
+
+================================
+TEST 3: NIST CTR ENCRYPTION
+================================
+
+================================
+AES-128 CTR ENCRYPTION
+================================
+Key                 : 2B7E151628AED2A6ABF7158809CF4F3C
+Initial Counter     : F0F1F2F3F4F5F6F7F8F9FAFBFCFDFEFF
+Input length: 64
+
+========== BLOCK 1 ==========
+Counter             : F0F1F2F3F4F5F6F7F8F9FAFBFCFDFEFF
+Plaintext block     : 6BC1BEE22E409F96E93D7E117393172A
+Block length: 16
+
+================================
+AES-128 ENCRYPTION
+================================
+
+Initial State:
+F0 F4 F8 FC 
+F1 F5 F9 FD 
+F2 F6 FA FE 
+F3 F7 FB FF 
+
+KEY EXPANSION
+Round Key  0: 2B7E151628AED2A6ABF7158809CF4F3C
+Round Key  1: A0FAFE1788542CB123A339392A6C7605
+Round Key  2: F2C295F27A96B9435935807A7359F67F
+Round Key  3: 3D80477D4716FE3E1E237E446D7A883B
+Round Key  4: EF44A541A8525B7FB671253BDB0BAD00
+Round Key  5: D4D1C6F87C839D87CAF2B8BC11F915BC
+Round Key  6: 6D88A37A110B3EFDDBF98641CA0093FD
+Round Key  7: 4E54F70E5F5FC9F384A64FB24EA6DC4F
+Round Key  8: EAD27321B58DBAD2312BF5607F8D292F
+Round Key  9: AC7766F319FADC2128D12941575C006E
+Round Key 10: D014F9A8C9EE2589E13F0CC8B6630CA6
+
+========== ROUND 0 ==========
+
+Round Key:
+2B 28 AB 09 
+7E AE F7 CF 
+15 D2 15 4F 
+16 A6 88 3C 
+
+After AddRoundKey:
+DB DC 53 F5 
+8F 5B 0E 32 
+E7 24 EF B1 
+E5 51 73 C3 
+
+========== ROUND 1 ==========
+
+After SubBytes:
+B9 86 ED E6 
+73 39 AB 23 
+94 36 DF C8 
+D9 D1 8F 2E 
+
+After ShiftRows:
+B9 86 ED E6 
+39 AB 23 73 
+DF C8 94 36 
+2E D9 D1 8F 
+
+After MixColumns:
+D3 E0 E1 FB 
+9F 51 DD D5 
+57 D6 95 73 
+6A 5B 22 71 
+
+Round Key:
+A0 88 23 2A 
+FA 54 A3 6C 
+FE 2C 39 76 
+17 B1 39 05 
+
+After AddRoundKey:
+73 68 C2 D1 
+65 05 7E B9 
+A9 FA AC 05 
+7D EA 1B 74 
+
+========== ROUND 2 ==========
+
+After SubBytes:
+8F 45 25 3E 
+4D 6B F3 56 
+D3 2D 91 6B 
+FF 87 AF 92 
+
+After ShiftRows:
+8F 45 25 3E 
+6B F3 56 4D 
+91 6B D3 2D 
+92 FF 87 AF 
+
+After MixColumns:
+BB 10 E4 29 
+63 FA 60 7C 
+70 7A 5C C3 
+4F B2 FF 67 
+
+Round Key:
+F2 7A 59 73 
+C2 96 35 59 
+95 B9 80 F6 
+F2 43 7A 7F 
+
+After AddRoundKey:
+49 6A BD 5A 
+A1 6C 55 25 
+E5 C3 DC 35 
+BD F1 85 18 
+
+========== ROUND 3 ==========
+
+After SubBytes:
+3B 02 7A BE 
+32 50 FC 3F 
+D9 2E 86 96 
+7A A1 97 AD 
+
+After ShiftRows:
+3B 02 7A BE 
+50 FC 3F 32 
+86 96 D9 2E 
+AD 7A A1 97 
+
+After MixColumns:
+AD F7 CD 88 
+A7 3A D5 3F 
+90 47 14 72 
+DA 98 31 F0 
+
+Round Key:
+3D 47 1E 6D 
+80 16 23 7A 
+47 FE 7E 88 
+7D 3E 44 3B 
+
+After AddRoundKey:
+90 B0 D3 E5 
+27 2C F6 45 
+D7 B9 6A FA 
+A7 A6 75 CB 
+
+========== ROUND 4 ==========
+
+After SubBytes:
+60 E7 66 D9 
+CC 71 42 6E 
+0E 56 02 2D 
+5C 24 9D 1F 
+
+After ShiftRows:
+60 E7 66 D9 
+71 42 6E CC 
+02 2D 0E 56 
+1F 5C 24 9D 
+
+After MixColumns:
+4E 62 54 2D 
+9B 48 8C 3D 
+34 1B 78 05 
+ED E5 82 CB 
+
+Round Key:
+EF A8 B6 DB 
+44 52 71 0B 
+A5 5B 25 AD 
+41 7F 3B 00 
+
+After AddRoundKey:
+A1 CA E2 F6 
+DF 1A FD 36 
+91 40 5D A8 
+AC 9A B9 CB 
+
+========== ROUND 5 ==========
+
+After SubBytes:
+32 74 98 42 
+9E A2 54 05 
+81 09 4C C2 
+91 B8 56 1F 
+
+After ShiftRows:
+32 74 98 42 
+A2 54 05 9E 
+4C C2 81 09 
+1F 91 B8 56 
+
+After MixColumns:
+CA 47 1D 62 
+A6 10 B2 28 
+29 17 57 34 
+86 33 5C FD 
+
+Round Key:
+D4 7C CA 11 
+D1 83 F2 F9 
+C6 9D B8 15 
+F8 87 BC BC 
+
+After AddRoundKey:
+1E 3B D7 73 
+77 93 40 D1 
+EF 8A EF 21 
+7E B4 E0 41 
+
+========== ROUND 6 ==========
+
+After SubBytes:
+72 E2 0E 8F 
+F5 DC 09 3E 
+DF 7E DF FD 
+F3 8D E1 83 
+
+After ShiftRows:
+72 E2 0E 8F 
+DC 09 3E F5 
+DF FD DF 7E 
+83 F3 8D E1 
+
+After MixColumns:
+C7 CA 0C 9E 
+28 1F 85 1D 
+95 04 19 BE 
+88 34 F2 D8 
+
+Round Key:
+6D 11 DB CA 
+88 0B F9 00 
+A3 3E 86 93 
+7A FD 41 FD 
+
+After AddRoundKey:
+AA DB D7 54 
+A0 14 7C 1D 
+36 3A 9F 2D 
+F2 C9 B3 25 
+
+========== ROUND 7 ==========
+
+After SubBytes:
+AC B9 0E 20 
+E0 FA 10 A4 
+05 80 DB D8 
+89 DD 6D 3F 
+
+After ShiftRows:
+AC B9 0E 20 
+FA 10 A4 E0 
+DB D8 05 80 
+3F 89 DD 6D 
+
+After MixColumns:
+B2 08 33 96 
+0A 63 8F 0D 
+BA 82 DC 6C 
+B0 11 12 DA 
+
+Round Key:
+4E 5F 84 4E 
+54 5F A6 A6 
+F7 C9 4F DC 
+0E F3 B2 4F 
+
+After AddRoundKey:
+FC 57 B7 D8 
+5E 3C 29 AB 
+4D 4B 93 B0 
+BE E2 A0 95 
+
+========== ROUND 8 ==========
+
+After SubBytes:
+B0 5B A9 61 
+58 EB A5 62 
+E3 B3 DC E7 
+AE 98 E0 2A 
+
+After ShiftRows:
+B0 5B A9 61 
+EB A5 62 58 
+DC E7 E3 B3 
+2A AE 98 E0 
+
+After MixColumns:
+AB 0B 94 79 
+28 96 CB FF 
+86 C2 A5 7F 
+A8 E8 4A 93 
+
+Round Key:
+EA B5 31 7F 
+D2 8D 2B 8D 
+73 BA F5 29 
+21 D2 60 2F 
+
+After AddRoundKey:
+41 BE A5 06 
+FA 1B E0 72 
+F5 78 50 56 
+89 3A 2A BC 
+
+========== ROUND 9 ==========
+
+After SubBytes:
+83 AE 06 6F 
+2D AF E1 40 
+E6 BC 53 B1 
+A7 80 E5 65 
+
+After ShiftRows:
+83 AE 06 6F 
+AF E1 40 2D 
+53 B1 E6 BC 
+65 A7 80 E5 
+
+After MixColumns:
+C1 69 AA F0 
+56 18 37 0F 
+25 C4 0A 15 
+A8 EC B7 F1 
+
+Round Key:
+AC 19 28 57 
+77 FA D1 5C 
+66 DC 29 00 
+F3 21 41 6E 
+
+After AddRoundKey:
+6D 70 82 A7 
+21 E2 E6 53 
+43 18 23 15 
+5B CD F6 9F 
+
+========== ROUND 10 ==========
+
+After SubBytes:
+3C 51 13 5C 
+FD 98 8E ED 
+1A AD 26 59 
+39 BD 42 DB 
+
+After ShiftRows:
+3C 51 13 5C 
+98 8E ED FD 
+26 59 1A AD 
+DB 39 BD 42 
+
+Round Key:
+D0 C9 E1 B6 
+14 EE 3F 63 
+F9 25 0C 0C 
+A8 89 C8 A6 
+
+After AddRoundKey:
+EC 98 F2 EA 
+8C 60 D2 9E 
+DF 7C 16 A1 
+73 B0 75 E4 
+
+Final Ciphertext State:
+EC 98 F2 EA 
+8C 60 D2 9E 
+DF 7C 16 A1 
+73 B0 75 E4 
+
+Ciphertext: EC8CDF7398607CB0F2D21675EA9EA1E4
+Keystream           : EC8CDF7398607CB0F2D21675EA9EA1E4
+Ciphertext block    : 874D6191B620E3261BEF6864990DB6CE
+
+========== BLOCK 2 ==========
+Counter             : F0F1F2F3F4F5F6F7F8F9FAFBFCFDFF00
+Plaintext block     : AE2D8A571E03AC9C9EB76FAC45AF8E51
+Block length: 16
+
+================================
+AES-128 ENCRYPTION
+================================
+
+Initial State:
+F0 F4 F8 FC 
+F1 F5 F9 FD 
+F2 F6 FA FF 
+F3 F7 FB 00 
+
+KEY EXPANSION
+Round Key  0: 2B7E151628AED2A6ABF7158809CF4F3C
+Round Key  1: A0FAFE1788542CB123A339392A6C7605
+Round Key  2: F2C295F27A96B9435935807A7359F67F
+Round Key  3: 3D80477D4716FE3E1E237E446D7A883B
+Round Key  4: EF44A541A8525B7FB671253BDB0BAD00
+Round Key  5: D4D1C6F87C839D87CAF2B8BC11F915BC
+Round Key  6: 6D88A37A110B3EFDDBF98641CA0093FD
+Round Key  7: 4E54F70E5F5FC9F384A64FB24EA6DC4F
+Round Key  8: EAD27321B58DBAD2312BF5607F8D292F
+Round Key  9: AC7766F319FADC2128D12941575C006E
+Round Key 10: D014F9A8C9EE2589E13F0CC8B6630CA6
+
+========== ROUND 0 ==========
+
+Round Key:
+2B 28 AB 09 
+7E AE F7 CF 
+15 D2 15 4F 
+16 A6 88 3C 
+
+After AddRoundKey:
+DB DC 53 F5 
+8F 5B 0E 32 
+E7 24 EF B0 
+E5 51 73 3C 
+
+========== ROUND 1 ==========
+
+After SubBytes:
+B9 86 ED E6 
+73 39 AB 23 
+94 36 DF E7 
+D9 D1 8F EB 
+
+After ShiftRows:
+B9 86 ED E6 
+39 AB 23 73 
+DF E7 94 36 
+EB D9 D1 8F 
+
+After MixColumns:
+16 CF E1 FB 
+5A 20 DD D5 
+03 88 95 73 
+FB 74 22 71 
+
+Round Key:
+A0 88 23 2A 
+FA 54 A3 6C 
+FE 2C 39 76 
+17 B1 39 05 
+
+After AddRoundKey:
+B6 47 C2 D1 
+A0 74 7E B9 
+FD A4 AC 05 
+EC C5 1B 74 
+
+========== ROUND 2 ==========
+
+After SubBytes:
+4E A0 25 3E 
+E0 92 F3 56 
+54 49 91 6B 
+CE A6 AF 92 
+
+After ShiftRows:
+4E A0 25 3E 
+92 F3 56 E0 
+91 6B 54 49 
+92 CE A6 AF 
+
+After MixColumns:
+32 F0 42 A1 
+4B 2E D3 91 
+48 CC 2A A6 
+EE E4 3A AE 
+
+Round Key:
+F2 7A 59 73 
+C2 96 35 59 
+95 B9 80 F6 
+F2 43 7A 7F 
+
+After AddRoundKey:
+C0 8A 1B D2 
+89 B8 E6 C8 
+DD 75 AA 50 
+1C A7 40 D1 
+
+========== ROUND 3 ==========
+
+After SubBytes:
+BA 7E AF B5 
+A7 6C 8E E8 
+C1 9D AC 53 
+9C 5C 09 3E 
+
+After ShiftRows:
+BA 7E AF B5 
+6C 8E E8 A7 
+AC 53 C1 9D 
+3E 9C 5C 09 
+
+After MixColumns:
+49 BA FB 17 
+B3 10 60 55 
+D7 E9 3A 28 
+69 7C 7B EC 
+
+Round Key:
+3D 47 1E 6D 
+80 16 23 7A 
+47 FE 7E 88 
+7D 3E 44 3B 
+
+After AddRoundKey:
+74 FD E5 7A 
+33 06 43 2F 
+90 17 44 A0 
+14 42 3F D7 
+
+========== ROUND 4 ==========
+
+After SubBytes:
+92 54 D9 DA 
+C3 6F 1A 15 
+60 F0 1B E0 
+FA 2C 75 0E 
+
+After ShiftRows:
+92 54 D9 DA 
+6F 1A 15 C3 
+1B E0 60 F0 
+0E FA 2C 75 
+
+After MixColumns:
+9B 9C DA 74 
+6F A1 7F 39 
+D9 80 78 7D 
+C5 E9 5D AC 
+
+Round Key:
+EF A8 B6 DB 
+44 52 71 0B 
+A5 5B 25 AD 
+41 7F 3B 00 
+
+After AddRoundKey:
+74 34 6C AF 
+2B F3 0E 32 
+7C DB 5D D0 
+84 96 66 AC 
+
+========== ROUND 5 ==========
+
+After SubBytes:
+92 18 50 79 
+F1 0D AB 23 
+10 B9 4C 70 
+5F 90 33 91 
+
+After ShiftRows:
+92 18 50 79 
+0D AB 23 F1 
+4C 70 10 B9 
+91 5F 90 33 
+
+After MixColumns:
+F5 F9 45 70 
+CD 9A B6 63 
+AF B2 F8 B4 
+D5 4D F8 A5 
+
+Round Key:
+D4 7C CA 11 
+D1 83 F2 F9 
+C6 9D B8 15 
+F8 87 BC BC 
+
+After AddRoundKey:
+21 85 8F 61 
+1C 19 44 9A 
+69 2F 40 A1 
+2D CA 44 19 
+
+========== ROUND 6 ==========
+
+After SubBytes:
+FD 97 73 EF 
+9C D4 1B B8 
+F9 15 09 32 
+D8 74 1B D4 
+
+After ShiftRows:
+FD 97 73 EF 
+D4 1B B8 9C 
+09 32 F9 15 
+D4 D8 74 1B 
+
+After MixColumns:
+5B F2 B8 74 
+81 2F 7C E8 
+5C 9B BE 74 
+72 20 3C 95 
+
+Round Key:
+6D 11 DB CA 
+88 0B F9 00 
+A3 3E 86 93 
+7A FD 41 FD 
+
+After AddRoundKey:
+36 E3 63 BE 
+09 24 85 E8 
+FF A5 38 E7 
+08 DD 7D 68 
+
+========== ROUND 7 ==========
+
+After SubBytes:
+05 11 FB AE 
+01 36 97 9B 
+16 06 07 94 
+30 C1 FF 45 
+
+After ShiftRows:
+05 11 FB AE 
+36 97 9B 01 
+07 94 16 06 
+45 30 C1 FF 
+
+After MixColumns:
+12 24 8C BD 
+25 B3 2D 59 
+F2 E5 14 B9 
+B4 50 02 0B 
+
+Round Key:
+4E 5F 84 4E 
+54 5F A6 A6 
+F7 C9 4F DC 
+0E F3 B2 4F 
+
+After AddRoundKey:
+5C 7B 08 F3 
+71 EC 8B FF 
+05 2C 5B 65 
+BA A3 B0 44 
+
+========== ROUND 8 ==========
+
+After SubBytes:
+4A 21 30 0D 
+A3 CE 3D 16 
+6B 71 39 4D 
+F4 0A E7 1B 
+
+After ShiftRows:
+4A 21 30 0D 
+CE 3D 16 A3 
+39 4D 6B 71 
+1B F4 0A E7 
+
+After MixColumns:
+FF BC 3B 72 
+9D 78 AB 24 
+DB 81 EE 7E 
+1F E0 39 10 
+
+Round Key:
+EA B5 31 7F 
+D2 8D 2B 8D 
+73 BA F5 29 
+21 D2 60 2F 
+
+After AddRoundKey:
+15 09 0A 0D 
+4F F5 80 A9 
+A8 3B 1B 57 
+3E 32 59 3F 
+
+========== ROUND 9 ==========
+
+After SubBytes:
+59 01 67 D7 
+84 E6 CD D3 
+C2 E2 AF 5B 
+B2 23 CB 75 
+
+After ShiftRows:
+59 01 67 D7 
+E6 CD D3 84 
+AF 5B C2 E2 
+75 B2 23 CB 
+
+After MixColumns:
+59 A7 41 0B 
+11 DF A4 32 
+65 B7 4E CA 
+48 EA FE 89 
+
+Round Key:
+AC 19 28 57 
+77 FA D1 5C 
+66 DC 29 00 
+F3 21 41 6E 
+
+After AddRoundKey:
+F5 BE 69 5C 
+66 25 75 6E 
+03 6B 67 CA 
+BB CB BF E7 
+
+========== ROUND 10 ==========
+
+After SubBytes:
+E6 AE F9 4A 
+33 3F 9D 9F 
+7B 7F 85 74 
+EA 1F 08 94 
+
+After ShiftRows:
+E6 AE F9 4A 
+3F 9D 9F 33 
+85 74 7B 7F 
+94 EA 1F 08 
+
+Round Key:
+D0 C9 E1 B6 
+14 EE 3F 63 
+F9 25 0C 0C 
+A8 89 C8 A6 
+
+After AddRoundKey:
+36 67 18 FC 
+2B 73 A0 50 
+7C 51 77 73 
+3C 63 D7 AE 
+
+Final Ciphertext State:
+36 67 18 FC 
+2B 73 A0 50 
+7C 51 77 73 
+3C 63 D7 AE 
+
+Ciphertext: 362B7C3C6773516318A077D7FC5073AE
+Keystream           : 362B7C3C6773516318A077D7FC5073AE
+Ciphertext block    : 9806F66B7970FDFF8617187BB9FFFDFF
+
+========== BLOCK 3 ==========
+Counter             : F0F1F2F3F4F5F6F7F8F9FAFBFCFDFF01
+Plaintext block     : 30C81C46A35CE411E5FBC1191A0A52EF
+Block length: 16
+
+================================
+AES-128 ENCRYPTION
+================================
+
+Initial State:
+F0 F4 F8 FC 
+F1 F5 F9 FD 
+F2 F6 FA FF 
+F3 F7 FB 01 
+
+KEY EXPANSION
+Round Key  0: 2B7E151628AED2A6ABF7158809CF4F3C
+Round Key  1: A0FAFE1788542CB123A339392A6C7605
+Round Key  2: F2C295F27A96B9435935807A7359F67F
+Round Key  3: 3D80477D4716FE3E1E237E446D7A883B
+Round Key  4: EF44A541A8525B7FB671253BDB0BAD00
+Round Key  5: D4D1C6F87C839D87CAF2B8BC11F915BC
+Round Key  6: 6D88A37A110B3EFDDBF98641CA0093FD
+Round Key  7: 4E54F70E5F5FC9F384A64FB24EA6DC4F
+Round Key  8: EAD27321B58DBAD2312BF5607F8D292F
+Round Key  9: AC7766F319FADC2128D12941575C006E
+Round Key 10: D014F9A8C9EE2589E13F0CC8B6630CA6
+
+========== ROUND 0 ==========
+
+Round Key:
+2B 28 AB 09 
+7E AE F7 CF 
+15 D2 15 4F 
+16 A6 88 3C 
+
+After AddRoundKey:
+DB DC 53 F5 
+8F 5B 0E 32 
+E7 24 EF B0 
+E5 51 73 3D 
+
+========== ROUND 1 ==========
+
+After SubBytes:
+B9 86 ED E6 
+73 39 AB 23 
+94 36 DF E7 
+D9 D1 8F 27 
+
+After ShiftRows:
+B9 86 ED E6 
+39 AB 23 73 
+DF E7 94 36 
+27 D9 D1 8F 
+
+After MixColumns:
+DA CF E1 FB 
+96 20 DD D5 
+4C 88 95 73 
+78 74 22 71 
+
+Round Key:
+A0 88 23 2A 
+FA 54 A3 6C 
+FE 2C 39 76 
+17 B1 39 05 
+
+After AddRoundKey:
+7A 47 C2 D1 
+6C 74 7E B9 
+B2 A4 AC 05 
+6F C5 1B 74 
+
+========== ROUND 2 ==========
+
+After SubBytes:
+DA A0 25 3E 
+50 92 F3 56 
+37 49 91 6B 
+A8 A6 AF 92 
+
+After ShiftRows:
+DA A0 25 3E 
+92 F3 56 50 
+91 6B 37 49 
+92 A8 A6 AF 
+
+After MixColumns:
+01 96 21 6A 
+DF 48 76 EA 
+DC 66 EC 16 
+49 28 59 1E 
+
+Round Key:
+F2 7A 59 73 
+C2 96 35 59 
+95 B9 80 F6 
+F2 43 7A 7F 
+
+After AddRoundKey:
+F3 EC 78 19 
+1D DE 43 B3 
+49 DF 6C E0 
+BB 6B 23 61 
+
+========== ROUND 3 ==========
+
+After SubBytes:
+0D CE BC D4 
+A4 1D 1A 6D 
+3B 9E 50 E1 
+EA 7F 26 EF 
+
+After ShiftRows:
+0D CE BC D4 
+1D 1A 6D A4 
+50 E1 3B 9E 
+EF EA 7F 26 
+
+After MixColumns:
+82 A2 90 FC 
+28 28 54 18 
+9A 28 26 3D 
+9F 7D 77 11 
+
+Round Key:
+3D 47 1E 6D 
+80 16 23 7A 
+47 FE 7E 88 
+7D 3E 44 3B 
+
+After AddRoundKey:
+BF E5 8E 91 
+A8 3E 77 62 
+DD D6 58 B5 
+E2 43 33 2A 
+
+========== ROUND 4 ==========
+
+After SubBytes:
+08 D9 19 81 
+C2 B2 F5 AA 
+C1 F6 6A D5 
+98 1A C3 E5 
+
+After ShiftRows:
+08 D9 19 81 
+B2 F5 AA C2 
+6A D5 C1 F6 
+E5 98 1A C3 
+
+After MixColumns:
+52 E0 0C 71 
+2C D4 14 DC 
+5A 2E 04 EA 
+11 7B 74 31 
+
+Round Key:
+EF A8 B6 DB 
+44 52 71 0B 
+A5 5B 25 AD 
+41 7F 3B 00 
+
+After AddRoundKey:
+BD 48 BA AA 
+68 86 65 D7 
+FF 75 21 47 
+50 04 4F 31 
+
+========== ROUND 5 ==========
+
+After SubBytes:
+7A 52 F4 AC 
+45 44 4D 0E 
+16 9D FD A0 
+53 F2 84 C7 
+
+After ShiftRows:
+7A 52 F4 AC 
+44 4D 0E 45 
+FD A0 16 9D 
+C7 53 F2 84 
+
+After MixColumns:
+02 80 05 95 
+29 60 20 1E 
+8D B1 DB 5F 
+A2 BD E0 24 
+
+Round Key:
+D4 7C CA 11 
+D1 83 F2 F9 
+C6 9D B8 15 
+F8 87 BC BC 
+
+After AddRoundKey:
+D6 FC CF 84 
+F8 E3 D2 E7 
+4B 2C 63 4A 
+5A 3A 5C 98 
+
+========== ROUND 6 ==========
+
+After SubBytes:
+F6 B0 8A 5F 
+41 11 B5 94 
+B3 71 FB D6 
+BE 80 4A 46 
+
+After ShiftRows:
+F6 B0 8A 5F 
+11 B5 94 41 
+FB D6 B3 71 
+46 BE 80 4A 
+
+After MixColumns:
+79 D7 9B 46 
+84 1E F7 04 
+C0 6B F8 22 
+67 CF B9 45 
+
+Round Key:
+6D 11 DB CA 
+88 0B F9 00 
+A3 3E 86 93 
+7A FD 41 FD 
+
+After AddRoundKey:
+14 C6 40 8C 
+0C 15 0E 04 
+63 55 7E B1 
+1D 32 F8 B8 
+
+========== ROUND 7 ==========
+
+After SubBytes:
+FA B4 09 64 
+FE 59 AB F2 
+FB FC F3 C8 
+A4 23 41 6C 
+
+After ShiftRows:
+FA B4 09 64 
+59 AB F2 FE 
+F3 C8 FB FC 
+6C A4 23 41 
+
+After MixColumns:
+9B F9 C7 6C 
+2A 1E C3 DD 
+EA 63 73 BA 
+67 F7 54 2C 
+
+Round Key:
+4E 5F 84 4E 
+54 5F A6 A6 
+F7 C9 4F DC 
+0E F3 B2 4F 
+
+After AddRoundKey:
+D5 A6 43 22 
+7E 41 65 7B 
+1D AA 3C 66 
+69 04 E6 63 
+
+========== ROUND 8 ==========
+
+After SubBytes:
+03 24 1A 93 
+F3 83 4D 21 
+A4 AC EB 33 
+F9 F2 8E FB 
+
+After ShiftRows:
+03 24 1A 93 
+83 4D 21 F3 
+EB 33 A4 AC 
+FB F9 F2 8E 
+
+After MixColumns:
+88 55 01 11 
+C3 12 5D 0F 
+5B 1F 65 AA 
+80 FB 54 F6 
+
+Round Key:
+EA B5 31 7F 
+D2 8D 2B 8D 
+73 BA F5 29 
+21 D2 60 2F 
+
+After AddRoundKey:
+62 E0 30 6E 
+11 9F 76 82 
+28 A5 90 83 
+A1 29 34 D9 
+
+========== ROUND 9 ==========
+
+After SubBytes:
+AA E1 04 9F 
+82 DB 38 13 
+34 06 60 EC 
+32 A5 18 35 
+
+After ShiftRows:
+AA E1 04 9F 
+DB 38 13 82 
+60 EC 34 06 
+35 32 A5 18 
+
+After MixColumns:
+6C 4F AC A6 
+92 8C DB 92 
+EE 4C 8B 39 
+34 88 7A 0E 
+
+Round Key:
+AC 19 28 57 
+77 FA D1 5C 
+66 DC 29 00 
+F3 21 41 6E 
+
+After AddRoundKey:
+C0 56 84 F1 
+E5 76 0A CE 
+88 90 A2 39 
+C7 A9 3B 60 
+
+========== ROUND 10 ==========
+
+After SubBytes:
+BA B1 5F A1 
+D9 38 67 8B 
+C4 60 3A 12 
+C6 D3 E2 D0 
+
+After ShiftRows:
+BA B1 5F A1 
+38 67 8B D9 
+3A 12 C4 60 
+D0 C6 D3 E2 
+
+Round Key:
+D0 C9 E1 B6 
+14 EE 3F 63 
+F9 25 0C 0C 
+A8 89 C8 A6 
+
+After AddRoundKey:
+6A 78 BE 17 
+2C 89 B4 BA 
+C3 37 C8 6C 
+78 4F 1B 44 
+
+Final Ciphertext State:
+6A 78 BE 17 
+2C 89 B4 BA 
+C3 37 C8 6C 
+78 4F 1B 44 
+
+Ciphertext: 6A2CC3787889374FBEB4C81B17BA6C44
+Keystream           : 6A2CC3787889374FBEB4C81B17BA6C44
+Ciphertext block    : 5AE4DF3EDBD5D35E5B4F09020DB03EAB
+
+========== BLOCK 4 ==========
+Counter             : F0F1F2F3F4F5F6F7F8F9FAFBFCFDFF02
+Plaintext block     : F69F2445DF4F9B17AD2B417BE66C3710
+Block length: 16
+
+================================
+AES-128 ENCRYPTION
+================================
+
+Initial State:
+F0 F4 F8 FC 
+F1 F5 F9 FD 
+F2 F6 FA FF 
+F3 F7 FB 02 
+
+KEY EXPANSION
+Round Key  0: 2B7E151628AED2A6ABF7158809CF4F3C
+Round Key  1: A0FAFE1788542CB123A339392A6C7605
+Round Key  2: F2C295F27A96B9435935807A7359F67F
+Round Key  3: 3D80477D4716FE3E1E237E446D7A883B
+Round Key  4: EF44A541A8525B7FB671253BDB0BAD00
+Round Key  5: D4D1C6F87C839D87CAF2B8BC11F915BC
+Round Key  6: 6D88A37A110B3EFDDBF98641CA0093FD
+Round Key  7: 4E54F70E5F5FC9F384A64FB24EA6DC4F
+Round Key  8: EAD27321B58DBAD2312BF5607F8D292F
+Round Key  9: AC7766F319FADC2128D12941575C006E
+Round Key 10: D014F9A8C9EE2589E13F0CC8B6630CA6
+
+========== ROUND 0 ==========
+
+Round Key:
+2B 28 AB 09 
+7E AE F7 CF 
+15 D2 15 4F 
+16 A6 88 3C 
+
+After AddRoundKey:
+DB DC 53 F5 
+8F 5B 0E 32 
+E7 24 EF B0 
+E5 51 73 3E 
+
+========== ROUND 1 ==========
+
+After SubBytes:
+B9 86 ED E6 
+73 39 AB 23 
+94 36 DF E7 
+D9 D1 8F B2 
+
+After ShiftRows:
+B9 86 ED E6 
+39 AB 23 73 
+DF E7 94 36 
+B2 D9 D1 8F 
+
+After MixColumns:
+4F CF E1 FB 
+03 20 DD D5 
+E8 88 95 73 
+49 74 22 71 
+
+Round Key:
+A0 88 23 2A 
+FA 54 A3 6C 
+FE 2C 39 76 
+17 B1 39 05 
+
+After AddRoundKey:
+EF 47 C2 D1 
+F9 74 7E B9 
+16 A4 AC 05 
+5E C5 1B 74 
+
+========== ROUND 2 ==========
+
+After SubBytes:
+DF A0 25 3E 
+99 92 F3 56 
+47 49 91 6B 
+58 A6 AF 92 
+
+After ShiftRows:
+DF A0 25 3E 
+92 F3 56 99 
+91 6B 47 49 
+92 58 A6 AF 
+
+After MixColumns:
+0B 66 51 2A 
+DA B8 E6 63 
+D9 6D 0C DF 
+46 D3 29 D7 
+
+Round Key:
+F2 7A 59 73 
+C2 96 35 59 
+95 B9 80 F6 
+F2 43 7A 7F 
+
+After AddRoundKey:
+F9 1C 08 59 
+18 2E D3 3A 
+4C D4 8C 29 
+B4 90 53 A8 
+
+========== ROUND 3 ==========
+
+After SubBytes:
+99 9C 30 CB 
+AD 31 66 80 
+29 48 64 A5 
+8D 60 ED C2 
+
+After ShiftRows:
+99 9C 30 CB 
+31 66 80 AD 
+64 A5 29 48 
+C2 8D 60 ED 
+
+After MixColumns:
+DC A1 B2 C4 
+95 29 30 BF 
+3D 27 42 DA 
+7A 7D 39 62 
+
+Round Key:
+3D 47 1E 6D 
+80 16 23 7A 
+47 FE 7E 88 
+7D 3E 44 3B 
+
+After AddRoundKey:
+E1 E6 AC A9 
+15 3F 13 C5 
+7A D9 3C 52 
+07 43 7D 59 
+
+========== ROUND 4 ==========
+
+After SubBytes:
+F8 8E 91 D3 
+59 75 7D A6 
+DA 35 EB 00 
+C5 1A FF CB 
+
+After ShiftRows:
+F8 8E 91 D3 
+75 7D A6 59 
+EB 00 DA 35 
+CB C5 1A FF 
+
+After MixColumns:
+54 45 08 9C 
+FF B1 A9 C1 
+06 A7 B6 FA 
+00 65 E0 E7 
+
+Round Key:
+EF A8 B6 DB 
+44 52 71 0B 
+A5 5B 25 AD 
+41 7F 3B 00 
+
+After AddRoundKey:
+BB ED BE 47 
+BB E3 D8 CA 
+A3 FC 93 57 
+41 1A DB E7 
+
+========== ROUND 5 ==========
+
+After SubBytes:
+EA 55 AE A0 
+EA 11 61 74 
+0A B0 DC 5B 
+83 A2 B9 94 
+
+After ShiftRows:
+EA 55 AE A0 
+11 61 74 EA 
+DC 5B 0A B0 
+94 83 A2 B9 
+
+After MixColumns:
+B4 D1 73 77 
+23 F9 FA 1D 
+FF 1C 33 E1 
+DB D8 C8 C8 
+
+Round Key:
+D4 7C CA 11 
+D1 83 F2 F9 
+C6 9D B8 15 
+F8 87 BC BC 
+
+After AddRoundKey:
+60 AD B9 66 
+F2 7A 08 E4 
+39 81 8B F4 
+23 5F 74 74 
+
+========== ROUND 6 ==========
+
+After SubBytes:
+D0 95 56 33 
+89 DA 30 69 
+12 0C 3D BF 
+26 CF 92 92 
+
+After ShiftRows:
+D0 95 56 33 
+DA 30 69 89 
+3D BF 12 0C 
+92 26 CF 92 
+
+After MixColumns:
+61 F8 CA 78 
+AA 09 7D BC 
+DD AA 51 0F 
+B3 67 04 EF 
+
+Round Key:
+6D 11 DB CA 
+88 0B F9 00 
+A3 3E 86 93 
+7A FD 41 FD 
+
+After AddRoundKey:
+0C E9 11 B2 
+22 02 84 BC 
+7E 94 D7 9C 
+C9 9A 45 12 
+
+========== ROUND 7 ==========
+
+After SubBytes:
+FE 1E 82 37 
+93 77 5F 65 
+F3 22 0E DE 
+DD B8 6E C9 
+
+After ShiftRows:
+FE 1E 82 37 
+77 5F 65 93 
+0E DE F3 22 
+C9 DD B8 6E 
+
+After MixColumns:
+B9 DE FB 8C 
+CB 04 FE 02 
+D5 9A C9 52 
+E9 02 60 34 
+
+Round Key:
+4E 5F 84 4E 
+54 5F A6 A6 
+F7 C9 4F DC 
+0E F3 B2 4F 
+
+After AddRoundKey:
+F7 81 7F C2 
+9F 5B 58 A4 
+22 53 86 8E 
+E7 F1 D2 7B 
+
+========== ROUND 8 ==========
+
+After SubBytes:
+68 0C D2 25 
+DB 39 6A 49 
+93 ED 44 19 
+94 A1 B5 21 
+
+After ShiftRows:
+68 0C D2 25 
+39 6A 49 DB 
+44 19 93 ED 
+21 94 A1 B5 
+
+After MixColumns:
+FE 2B 56 64 
+F7 67 4F 11 
+BA F3 5E FB 
+87 54 EE 28 
+
+Round Key:
+EA B5 31 7F 
+D2 8D 2B 8D 
+73 BA F5 29 
+21 D2 60 2F 
+
+After AddRoundKey:
+14 9E 67 1B 
+25 EA 64 9C 
+C9 49 AB D2 
+A6 86 8E 07 
+
+========== ROUND 9 ==========
+
+After SubBytes:
+FA 0B 85 AF 
+3F 87 43 DE 
+DD 3B 62 B5 
+24 44 19 C5 
+
+After ShiftRows:
+FA 0B 85 AF 
+87 43 DE 3F 
+62 B5 DD 3B 
+C5 24 44 19 
+
+After MixColumns:
+DA 42 F1 26 
+8C 6D 1A 85 
+ED 55 36 CD 
+61 A3 1F DC 
+
+Round Key:
+AC 19 28 57 
+77 FA D1 5C 
+66 DC 29 00 
+F3 21 41 6E 
+
+After AddRoundKey:
+76 5B D9 71 
+FB 97 CB D9 
+8B 89 1F CD 
+92 82 5E B2 
+
+========== ROUND 10 ==========
+
+After SubBytes:
+38 39 35 A3 
+0F 88 1F 35 
+3D A7 C0 BD 
+4F 13 58 37 
+
+After ShiftRows:
+38 39 35 A3 
+88 1F 35 0F 
+C0 BD 3D A7 
+37 4F 13 58 
+
+Round Key:
+D0 C9 E1 B6 
+14 EE 3F 63 
+F9 25 0C 0C 
+A8 89 C8 A6 
+
+After AddRoundKey:
+E8 F0 D4 15 
+9C F1 0A 6C 
+39 98 31 AB 
+9F C6 DB FE 
+
+Final Ciphertext State:
+E8 F0 D4 15 
+9C F1 0A 6C 
+39 98 31 AB 
+9F C6 DB FE 
+
+Ciphertext: E89C399FF0F198C6D40A31DB156CABFE
+Keystream           : E89C399FF0F198C6D40A31DB156CABFE
+Ciphertext block    : 1E031DDA2FBE03D1792170A0F3009CEE
+
+CTR PROCESSING RESULT
+Final ciphertext    : 874D6191B620E3261BEF6864990DB6CE9806F66B7970FDFF8617187BB9FFFDFF5AE4DF3EDBD5D35E5B4F09020DB03EAB1E031DDA2FBE03D1792170A0F3009CEE
+Output length: 64
+Expected: 874D6191B620E3261BEF6864990DB6CE9806F66B7970FDFF8617187BB9FFFDFF5AE4DF3EDBD5D35E5B4F09020DB03EAB1E031DDA2FBE03D1792170A0F3009CEE
+Actual: 874D6191B620E3261BEF6864990DB6CE9806F66B7970FDFF8617187BB9FFFDFF5AE4DF3EDBD5D35E5B4F09020DB03EAB1E031DDA2FBE03D1792170A0F3009CEE
+NIST CTR Encryption: PASS
+
+================================
+TEST 4: NIST CTR DECRYPTION
+================================
+
+================================
+AES-128 CTR DECRYPTION
+================================
+Key                 : 2B7E151628AED2A6ABF7158809CF4F3C
+Initial Counter     : F0F1F2F3F4F5F6F7F8F9FAFBFCFDFEFF
+Input length: 64
+
+========== BLOCK 1 ==========
+Counter             : F0F1F2F3F4F5F6F7F8F9FAFBFCFDFEFF
+Ciphertext block    : 874D6191B620E3261BEF6864990DB6CE
+Block length: 16
+
+================================
+AES-128 ENCRYPTION
+================================
+
+Initial State:
+F0 F4 F8 FC 
+F1 F5 F9 FD 
+F2 F6 FA FE 
+F3 F7 FB FF 
+
+KEY EXPANSION
+Round Key  0: 2B7E151628AED2A6ABF7158809CF4F3C
+Round Key  1: A0FAFE1788542CB123A339392A6C7605
+Round Key  2: F2C295F27A96B9435935807A7359F67F
+Round Key  3: 3D80477D4716FE3E1E237E446D7A883B
+Round Key  4: EF44A541A8525B7FB671253BDB0BAD00
+Round Key  5: D4D1C6F87C839D87CAF2B8BC11F915BC
+Round Key  6: 6D88A37A110B3EFDDBF98641CA0093FD
+Round Key  7: 4E54F70E5F5FC9F384A64FB24EA6DC4F
+Round Key  8: EAD27321B58DBAD2312BF5607F8D292F
+Round Key  9: AC7766F319FADC2128D12941575C006E
+Round Key 10: D014F9A8C9EE2589E13F0CC8B6630CA6
+
+========== ROUND 0 ==========
+
+Round Key:
+2B 28 AB 09 
+7E AE F7 CF 
+15 D2 15 4F 
+16 A6 88 3C 
+
+After AddRoundKey:
+DB DC 53 F5 
+8F 5B 0E 32 
+E7 24 EF B1 
+E5 51 73 C3 
+
+========== ROUND 1 ==========
+
+After SubBytes:
+B9 86 ED E6 
+73 39 AB 23 
+94 36 DF C8 
+D9 D1 8F 2E 
+
+After ShiftRows:
+B9 86 ED E6 
+39 AB 23 73 
+DF C8 94 36 
+2E D9 D1 8F 
+
+After MixColumns:
+D3 E0 E1 FB 
+9F 51 DD D5 
+57 D6 95 73 
+6A 5B 22 71 
+
+Round Key:
+A0 88 23 2A 
+FA 54 A3 6C 
+FE 2C 39 76 
+17 B1 39 05 
+
+After AddRoundKey:
+73 68 C2 D1 
+65 05 7E B9 
+A9 FA AC 05 
+7D EA 1B 74 
+
+========== ROUND 2 ==========
+
+After SubBytes:
+8F 45 25 3E 
+4D 6B F3 56 
+D3 2D 91 6B 
+FF 87 AF 92 
+
+After ShiftRows:
+8F 45 25 3E 
+6B F3 56 4D 
+91 6B D3 2D 
+92 FF 87 AF 
+
+After MixColumns:
+BB 10 E4 29 
+63 FA 60 7C 
+70 7A 5C C3 
+4F B2 FF 67 
+
+Round Key:
+F2 7A 59 73 
+C2 96 35 59 
+95 B9 80 F6 
+F2 43 7A 7F 
+
+After AddRoundKey:
+49 6A BD 5A 
+A1 6C 55 25 
+E5 C3 DC 35 
+BD F1 85 18 
+
+========== ROUND 3 ==========
+
+After SubBytes:
+3B 02 7A BE 
+32 50 FC 3F 
+D9 2E 86 96 
+7A A1 97 AD 
+
+After ShiftRows:
+3B 02 7A BE 
+50 FC 3F 32 
+86 96 D9 2E 
+AD 7A A1 97 
+
+After MixColumns:
+AD F7 CD 88 
+A7 3A D5 3F 
+90 47 14 72 
+DA 98 31 F0 
+
+Round Key:
+3D 47 1E 6D 
+80 16 23 7A 
+47 FE 7E 88 
+7D 3E 44 3B 
+
+After AddRoundKey:
+90 B0 D3 E5 
+27 2C F6 45 
+D7 B9 6A FA 
+A7 A6 75 CB 
+
+========== ROUND 4 ==========
+
+After SubBytes:
+60 E7 66 D9 
+CC 71 42 6E 
+0E 56 02 2D 
+5C 24 9D 1F 
+
+After ShiftRows:
+60 E7 66 D9 
+71 42 6E CC 
+02 2D 0E 56 
+1F 5C 24 9D 
+
+After MixColumns:
+4E 62 54 2D 
+9B 48 8C 3D 
+34 1B 78 05 
+ED E5 82 CB 
+
+Round Key:
+EF A8 B6 DB 
+44 52 71 0B 
+A5 5B 25 AD 
+41 7F 3B 00 
+
+After AddRoundKey:
+A1 CA E2 F6 
+DF 1A FD 36 
+91 40 5D A8 
+AC 9A B9 CB 
+
+========== ROUND 5 ==========
+
+After SubBytes:
+32 74 98 42 
+9E A2 54 05 
+81 09 4C C2 
+91 B8 56 1F 
+
+After ShiftRows:
+32 74 98 42 
+A2 54 05 9E 
+4C C2 81 09 
+1F 91 B8 56 
+
+After MixColumns:
+CA 47 1D 62 
+A6 10 B2 28 
+29 17 57 34 
+86 33 5C FD 
+
+Round Key:
+D4 7C CA 11 
+D1 83 F2 F9 
+C6 9D B8 15 
+F8 87 BC BC 
+
+After AddRoundKey:
+1E 3B D7 73 
+77 93 40 D1 
+EF 8A EF 21 
+7E B4 E0 41 
+
+========== ROUND 6 ==========
+
+After SubBytes:
+72 E2 0E 8F 
+F5 DC 09 3E 
+DF 7E DF FD 
+F3 8D E1 83 
+
+After ShiftRows:
+72 E2 0E 8F 
+DC 09 3E F5 
+DF FD DF 7E 
+83 F3 8D E1 
+
+After MixColumns:
+C7 CA 0C 9E 
+28 1F 85 1D 
+95 04 19 BE 
+88 34 F2 D8 
+
+Round Key:
+6D 11 DB CA 
+88 0B F9 00 
+A3 3E 86 93 
+7A FD 41 FD 
+
+After AddRoundKey:
+AA DB D7 54 
+A0 14 7C 1D 
+36 3A 9F 2D 
+F2 C9 B3 25 
+
+========== ROUND 7 ==========
+
+After SubBytes:
+AC B9 0E 20 
+E0 FA 10 A4 
+05 80 DB D8 
+89 DD 6D 3F 
+
+After ShiftRows:
+AC B9 0E 20 
+FA 10 A4 E0 
+DB D8 05 80 
+3F 89 DD 6D 
+
+After MixColumns:
+B2 08 33 96 
+0A 63 8F 0D 
+BA 82 DC 6C 
+B0 11 12 DA 
+
+Round Key:
+4E 5F 84 4E 
+54 5F A6 A6 
+F7 C9 4F DC 
+0E F3 B2 4F 
+
+After AddRoundKey:
+FC 57 B7 D8 
+5E 3C 29 AB 
+4D 4B 93 B0 
+BE E2 A0 95 
+
+========== ROUND 8 ==========
+
+After SubBytes:
+B0 5B A9 61 
+58 EB A5 62 
+E3 B3 DC E7 
+AE 98 E0 2A 
+
+After ShiftRows:
+B0 5B A9 61 
+EB A5 62 58 
+DC E7 E3 B3 
+2A AE 98 E0 
+
+After MixColumns:
+AB 0B 94 79 
+28 96 CB FF 
+86 C2 A5 7F 
+A8 E8 4A 93 
+
+Round Key:
+EA B5 31 7F 
+D2 8D 2B 8D 
+73 BA F5 29 
+21 D2 60 2F 
+
+After AddRoundKey:
+41 BE A5 06 
+FA 1B E0 72 
+F5 78 50 56 
+89 3A 2A BC 
+
+========== ROUND 9 ==========
+
+After SubBytes:
+83 AE 06 6F 
+2D AF E1 40 
+E6 BC 53 B1 
+A7 80 E5 65 
+
+After ShiftRows:
+83 AE 06 6F 
+AF E1 40 2D 
+53 B1 E6 BC 
+65 A7 80 E5 
+
+After MixColumns:
+C1 69 AA F0 
+56 18 37 0F 
+25 C4 0A 15 
+A8 EC B7 F1 
+
+Round Key:
+AC 19 28 57 
+77 FA D1 5C 
+66 DC 29 00 
+F3 21 41 6E 
+
+After AddRoundKey:
+6D 70 82 A7 
+21 E2 E6 53 
+43 18 23 15 
+5B CD F6 9F 
+
+========== ROUND 10 ==========
+
+After SubBytes:
+3C 51 13 5C 
+FD 98 8E ED 
+1A AD 26 59 
+39 BD 42 DB 
+
+After ShiftRows:
+3C 51 13 5C 
+98 8E ED FD 
+26 59 1A AD 
+DB 39 BD 42 
+
+Round Key:
+D0 C9 E1 B6 
+14 EE 3F 63 
+F9 25 0C 0C 
+A8 89 C8 A6 
+
+After AddRoundKey:
+EC 98 F2 EA 
+8C 60 D2 9E 
+DF 7C 16 A1 
+73 B0 75 E4 
+
+Final Ciphertext State:
+EC 98 F2 EA 
+8C 60 D2 9E 
+DF 7C 16 A1 
+73 B0 75 E4 
+
+Ciphertext: EC8CDF7398607CB0F2D21675EA9EA1E4
+Keystream           : EC8CDF7398607CB0F2D21675EA9EA1E4
+Plaintext block     : 6BC1BEE22E409F96E93D7E117393172A
+
+========== BLOCK 2 ==========
+Counter             : F0F1F2F3F4F5F6F7F8F9FAFBFCFDFF00
+Ciphertext block    : 9806F66B7970FDFF8617187BB9FFFDFF
+Block length: 16
+
+================================
+AES-128 ENCRYPTION
+================================
+
+Initial State:
+F0 F4 F8 FC 
+F1 F5 F9 FD 
+F2 F6 FA FF 
+F3 F7 FB 00 
+
+KEY EXPANSION
+Round Key  0: 2B7E151628AED2A6ABF7158809CF4F3C
+Round Key  1: A0FAFE1788542CB123A339392A6C7605
+Round Key  2: F2C295F27A96B9435935807A7359F67F
+Round Key  3: 3D80477D4716FE3E1E237E446D7A883B
+Round Key  4: EF44A541A8525B7FB671253BDB0BAD00
+Round Key  5: D4D1C6F87C839D87CAF2B8BC11F915BC
+Round Key  6: 6D88A37A110B3EFDDBF98641CA0093FD
+Round Key  7: 4E54F70E5F5FC9F384A64FB24EA6DC4F
+Round Key  8: EAD27321B58DBAD2312BF5607F8D292F
+Round Key  9: AC7766F319FADC2128D12941575C006E
+Round Key 10: D014F9A8C9EE2589E13F0CC8B6630CA6
+
+========== ROUND 0 ==========
+
+Round Key:
+2B 28 AB 09 
+7E AE F7 CF 
+15 D2 15 4F 
+16 A6 88 3C 
+
+After AddRoundKey:
+DB DC 53 F5 
+8F 5B 0E 32 
+E7 24 EF B0 
+E5 51 73 3C 
+
+========== ROUND 1 ==========
+
+After SubBytes:
+B9 86 ED E6 
+73 39 AB 23 
+94 36 DF E7 
+D9 D1 8F EB 
+
+After ShiftRows:
+B9 86 ED E6 
+39 AB 23 73 
+DF E7 94 36 
+EB D9 D1 8F 
+
+After MixColumns:
+16 CF E1 FB 
+5A 20 DD D5 
+03 88 95 73 
+FB 74 22 71 
+
+Round Key:
+A0 88 23 2A 
+FA 54 A3 6C 
+FE 2C 39 76 
+17 B1 39 05 
+
+After AddRoundKey:
+B6 47 C2 D1 
+A0 74 7E B9 
+FD A4 AC 05 
+EC C5 1B 74 
+
+========== ROUND 2 ==========
+
+After SubBytes:
+4E A0 25 3E 
+E0 92 F3 56 
+54 49 91 6B 
+CE A6 AF 92 
+
+After ShiftRows:
+4E A0 25 3E 
+92 F3 56 E0 
+91 6B 54 49 
+92 CE A6 AF 
+
+After MixColumns:
+32 F0 42 A1 
+4B 2E D3 91 
+48 CC 2A A6 
+EE E4 3A AE 
+
+Round Key:
+F2 7A 59 73 
+C2 96 35 59 
+95 B9 80 F6 
+F2 43 7A 7F 
+
+After AddRoundKey:
+C0 8A 1B D2 
+89 B8 E6 C8 
+DD 75 AA 50 
+1C A7 40 D1 
+
+========== ROUND 3 ==========
+
+After SubBytes:
+BA 7E AF B5 
+A7 6C 8E E8 
+C1 9D AC 53 
+9C 5C 09 3E 
+
+After ShiftRows:
+BA 7E AF B5 
+6C 8E E8 A7 
+AC 53 C1 9D 
+3E 9C 5C 09 
+
+After MixColumns:
+49 BA FB 17 
+B3 10 60 55 
+D7 E9 3A 28 
+69 7C 7B EC 
+
+Round Key:
+3D 47 1E 6D 
+80 16 23 7A 
+47 FE 7E 88 
+7D 3E 44 3B 
+
+After AddRoundKey:
+74 FD E5 7A 
+33 06 43 2F 
+90 17 44 A0 
+14 42 3F D7 
+
+========== ROUND 4 ==========
+
+After SubBytes:
+92 54 D9 DA 
+C3 6F 1A 15 
+60 F0 1B E0 
+FA 2C 75 0E 
+
+After ShiftRows:
+92 54 D9 DA 
+6F 1A 15 C3 
+1B E0 60 F0 
+0E FA 2C 75 
+
+After MixColumns:
+9B 9C DA 74 
+6F A1 7F 39 
+D9 80 78 7D 
+C5 E9 5D AC 
+
+Round Key:
+EF A8 B6 DB 
+44 52 71 0B 
+A5 5B 25 AD 
+41 7F 3B 00 
+
+After AddRoundKey:
+74 34 6C AF 
+2B F3 0E 32 
+7C DB 5D D0 
+84 96 66 AC 
+
+========== ROUND 5 ==========
+
+After SubBytes:
+92 18 50 79 
+F1 0D AB 23 
+10 B9 4C 70 
+5F 90 33 91 
+
+After ShiftRows:
+92 18 50 79 
+0D AB 23 F1 
+4C 70 10 B9 
+91 5F 90 33 
+
+After MixColumns:
+F5 F9 45 70 
+CD 9A B6 63 
+AF B2 F8 B4 
+D5 4D F8 A5 
+
+Round Key:
+D4 7C CA 11 
+D1 83 F2 F9 
+C6 9D B8 15 
+F8 87 BC BC 
+
+After AddRoundKey:
+21 85 8F 61 
+1C 19 44 9A 
+69 2F 40 A1 
+2D CA 44 19 
+
+========== ROUND 6 ==========
+
+After SubBytes:
+FD 97 73 EF 
+9C D4 1B B8 
+F9 15 09 32 
+D8 74 1B D4 
+
+After ShiftRows:
+FD 97 73 EF 
+D4 1B B8 9C 
+09 32 F9 15 
+D4 D8 74 1B 
+
+After MixColumns:
+5B F2 B8 74 
+81 2F 7C E8 
+5C 9B BE 74 
+72 20 3C 95 
+
+Round Key:
+6D 11 DB CA 
+88 0B F9 00 
+A3 3E 86 93 
+7A FD 41 FD 
+
+After AddRoundKey:
+36 E3 63 BE 
+09 24 85 E8 
+FF A5 38 E7 
+08 DD 7D 68 
+
+========== ROUND 7 ==========
+
+After SubBytes:
+05 11 FB AE 
+01 36 97 9B 
+16 06 07 94 
+30 C1 FF 45 
+
+After ShiftRows:
+05 11 FB AE 
+36 97 9B 01 
+07 94 16 06 
+45 30 C1 FF 
+
+After MixColumns:
+12 24 8C BD 
+25 B3 2D 59 
+F2 E5 14 B9 
+B4 50 02 0B 
+
+Round Key:
+4E 5F 84 4E 
+54 5F A6 A6 
+F7 C9 4F DC 
+0E F3 B2 4F 
+
+After AddRoundKey:
+5C 7B 08 F3 
+71 EC 8B FF 
+05 2C 5B 65 
+BA A3 B0 44 
+
+========== ROUND 8 ==========
+
+After SubBytes:
+4A 21 30 0D 
+A3 CE 3D 16 
+6B 71 39 4D 
+F4 0A E7 1B 
+
+After ShiftRows:
+4A 21 30 0D 
+CE 3D 16 A3 
+39 4D 6B 71 
+1B F4 0A E7 
+
+After MixColumns:
+FF BC 3B 72 
+9D 78 AB 24 
+DB 81 EE 7E 
+1F E0 39 10 
+
+Round Key:
+EA B5 31 7F 
+D2 8D 2B 8D 
+73 BA F5 29 
+21 D2 60 2F 
+
+After AddRoundKey:
+15 09 0A 0D 
+4F F5 80 A9 
+A8 3B 1B 57 
+3E 32 59 3F 
+
+========== ROUND 9 ==========
+
+After SubBytes:
+59 01 67 D7 
+84 E6 CD D3 
+C2 E2 AF 5B 
+B2 23 CB 75 
+
+After ShiftRows:
+59 01 67 D7 
+E6 CD D3 84 
+AF 5B C2 E2 
+75 B2 23 CB 
+
+After MixColumns:
+59 A7 41 0B 
+11 DF A4 32 
+65 B7 4E CA 
+48 EA FE 89 
+
+Round Key:
+AC 19 28 57 
+77 FA D1 5C 
+66 DC 29 00 
+F3 21 41 6E 
+
+After AddRoundKey:
+F5 BE 69 5C 
+66 25 75 6E 
+03 6B 67 CA 
+BB CB BF E7 
+
+========== ROUND 10 ==========
+
+After SubBytes:
+E6 AE F9 4A 
+33 3F 9D 9F 
+7B 7F 85 74 
+EA 1F 08 94 
+
+After ShiftRows:
+E6 AE F9 4A 
+3F 9D 9F 33 
+85 74 7B 7F 
+94 EA 1F 08 
+
+Round Key:
+D0 C9 E1 B6 
+14 EE 3F 63 
+F9 25 0C 0C 
+A8 89 C8 A6 
+
+After AddRoundKey:
+36 67 18 FC 
+2B 73 A0 50 
+7C 51 77 73 
+3C 63 D7 AE 
+
+Final Ciphertext State:
+36 67 18 FC 
+2B 73 A0 50 
+7C 51 77 73 
+3C 63 D7 AE 
+
+Ciphertext: 362B7C3C6773516318A077D7FC5073AE
+Keystream           : 362B7C3C6773516318A077D7FC5073AE
+Plaintext block     : AE2D8A571E03AC9C9EB76FAC45AF8E51
+
+========== BLOCK 3 ==========
+Counter             : F0F1F2F3F4F5F6F7F8F9FAFBFCFDFF01
+Ciphertext block    : 5AE4DF3EDBD5D35E5B4F09020DB03EAB
+Block length: 16
+
+================================
+AES-128 ENCRYPTION
+================================
+
+Initial State:
+F0 F4 F8 FC 
+F1 F5 F9 FD 
+F2 F6 FA FF 
+F3 F7 FB 01 
+
+KEY EXPANSION
+Round Key  0: 2B7E151628AED2A6ABF7158809CF4F3C
+Round Key  1: A0FAFE1788542CB123A339392A6C7605
+Round Key  2: F2C295F27A96B9435935807A7359F67F
+Round Key  3: 3D80477D4716FE3E1E237E446D7A883B
+Round Key  4: EF44A541A8525B7FB671253BDB0BAD00
+Round Key  5: D4D1C6F87C839D87CAF2B8BC11F915BC
+Round Key  6: 6D88A37A110B3EFDDBF98641CA0093FD
+Round Key  7: 4E54F70E5F5FC9F384A64FB24EA6DC4F
+Round Key  8: EAD27321B58DBAD2312BF5607F8D292F
+Round Key  9: AC7766F319FADC2128D12941575C006E
+Round Key 10: D014F9A8C9EE2589E13F0CC8B6630CA6
+
+========== ROUND 0 ==========
+
+Round Key:
+2B 28 AB 09 
+7E AE F7 CF 
+15 D2 15 4F 
+16 A6 88 3C 
+
+After AddRoundKey:
+DB DC 53 F5 
+8F 5B 0E 32 
+E7 24 EF B0 
+E5 51 73 3D 
+
+========== ROUND 1 ==========
+
+After SubBytes:
+B9 86 ED E6 
+73 39 AB 23 
+94 36 DF E7 
+D9 D1 8F 27 
+
+After ShiftRows:
+B9 86 ED E6 
+39 AB 23 73 
+DF E7 94 36 
+27 D9 D1 8F 
+
+After MixColumns:
+DA CF E1 FB 
+96 20 DD D5 
+4C 88 95 73 
+78 74 22 71 
+
+Round Key:
+A0 88 23 2A 
+FA 54 A3 6C 
+FE 2C 39 76 
+17 B1 39 05 
+
+After AddRoundKey:
+7A 47 C2 D1 
+6C 74 7E B9 
+B2 A4 AC 05 
+6F C5 1B 74 
+
+========== ROUND 2 ==========
+
+After SubBytes:
+DA A0 25 3E 
+50 92 F3 56 
+37 49 91 6B 
+A8 A6 AF 92 
+
+After ShiftRows:
+DA A0 25 3E 
+92 F3 56 50 
+91 6B 37 49 
+92 A8 A6 AF 
+
+After MixColumns:
+01 96 21 6A 
+DF 48 76 EA 
+DC 66 EC 16 
+49 28 59 1E 
+
+Round Key:
+F2 7A 59 73 
+C2 96 35 59 
+95 B9 80 F6 
+F2 43 7A 7F 
+
+After AddRoundKey:
+F3 EC 78 19 
+1D DE 43 B3 
+49 DF 6C E0 
+BB 6B 23 61 
+
+========== ROUND 3 ==========
+
+After SubBytes:
+0D CE BC D4 
+A4 1D 1A 6D 
+3B 9E 50 E1 
+EA 7F 26 EF 
+
+After ShiftRows:
+0D CE BC D4 
+1D 1A 6D A4 
+50 E1 3B 9E 
+EF EA 7F 26 
+
+After MixColumns:
+82 A2 90 FC 
+28 28 54 18 
+9A 28 26 3D 
+9F 7D 77 11 
+
+Round Key:
+3D 47 1E 6D 
+80 16 23 7A 
+47 FE 7E 88 
+7D 3E 44 3B 
+
+After AddRoundKey:
+BF E5 8E 91 
+A8 3E 77 62 
+DD D6 58 B5 
+E2 43 33 2A 
+
+========== ROUND 4 ==========
+
+After SubBytes:
+08 D9 19 81 
+C2 B2 F5 AA 
+C1 F6 6A D5 
+98 1A C3 E5 
+
+After ShiftRows:
+08 D9 19 81 
+B2 F5 AA C2 
+6A D5 C1 F6 
+E5 98 1A C3 
+
+After MixColumns:
+52 E0 0C 71 
+2C D4 14 DC 
+5A 2E 04 EA 
+11 7B 74 31 
+
+Round Key:
+EF A8 B6 DB 
+44 52 71 0B 
+A5 5B 25 AD 
+41 7F 3B 00 
+
+After AddRoundKey:
+BD 48 BA AA 
+68 86 65 D7 
+FF 75 21 47 
+50 04 4F 31 
+
+========== ROUND 5 ==========
+
+After SubBytes:
+7A 52 F4 AC 
+45 44 4D 0E 
+16 9D FD A0 
+53 F2 84 C7 
+
+After ShiftRows:
+7A 52 F4 AC 
+44 4D 0E 45 
+FD A0 16 9D 
+C7 53 F2 84 
+
+After MixColumns:
+02 80 05 95 
+29 60 20 1E 
+8D B1 DB 5F 
+A2 BD E0 24 
+
+Round Key:
+D4 7C CA 11 
+D1 83 F2 F9 
+C6 9D B8 15 
+F8 87 BC BC 
+
+After AddRoundKey:
+D6 FC CF 84 
+F8 E3 D2 E7 
+4B 2C 63 4A 
+5A 3A 5C 98 
+
+========== ROUND 6 ==========
+
+After SubBytes:
+F6 B0 8A 5F 
+41 11 B5 94 
+B3 71 FB D6 
+BE 80 4A 46 
+
+After ShiftRows:
+F6 B0 8A 5F 
+11 B5 94 41 
+FB D6 B3 71 
+46 BE 80 4A 
+
+After MixColumns:
+79 D7 9B 46 
+84 1E F7 04 
+C0 6B F8 22 
+67 CF B9 45 
+
+Round Key:
+6D 11 DB CA 
+88 0B F9 00 
+A3 3E 86 93 
+7A FD 41 FD 
+
+After AddRoundKey:
+14 C6 40 8C 
+0C 15 0E 04 
+63 55 7E B1 
+1D 32 F8 B8 
+
+========== ROUND 7 ==========
+
+After SubBytes:
+FA B4 09 64 
+FE 59 AB F2 
+FB FC F3 C8 
+A4 23 41 6C 
+
+After ShiftRows:
+FA B4 09 64 
+59 AB F2 FE 
+F3 C8 FB FC 
+6C A4 23 41 
+
+After MixColumns:
+9B F9 C7 6C 
+2A 1E C3 DD 
+EA 63 73 BA 
+67 F7 54 2C 
+
+Round Key:
+4E 5F 84 4E 
+54 5F A6 A6 
+F7 C9 4F DC 
+0E F3 B2 4F 
+
+After AddRoundKey:
+D5 A6 43 22 
+7E 41 65 7B 
+1D AA 3C 66 
+69 04 E6 63 
+
+========== ROUND 8 ==========
+
+After SubBytes:
+03 24 1A 93 
+F3 83 4D 21 
+A4 AC EB 33 
+F9 F2 8E FB 
+
+After ShiftRows:
+03 24 1A 93 
+83 4D 21 F3 
+EB 33 A4 AC 
+FB F9 F2 8E 
+
+After MixColumns:
+88 55 01 11 
+C3 12 5D 0F 
+5B 1F 65 AA 
+80 FB 54 F6 
+
+Round Key:
+EA B5 31 7F 
+D2 8D 2B 8D 
+73 BA F5 29 
+21 D2 60 2F 
+
+After AddRoundKey:
+62 E0 30 6E 
+11 9F 76 82 
+28 A5 90 83 
+A1 29 34 D9 
+
+========== ROUND 9 ==========
+
+After SubBytes:
+AA E1 04 9F 
+82 DB 38 13 
+34 06 60 EC 
+32 A5 18 35 
+
+After ShiftRows:
+AA E1 04 9F 
+DB 38 13 82 
+60 EC 34 06 
+35 32 A5 18 
+
+After MixColumns:
+6C 4F AC A6 
+92 8C DB 92 
+EE 4C 8B 39 
+34 88 7A 0E 
+
+Round Key:
+AC 19 28 57 
+77 FA D1 5C 
+66 DC 29 00 
+F3 21 41 6E 
+
+After AddRoundKey:
+C0 56 84 F1 
+E5 76 0A CE 
+88 90 A2 39 
+C7 A9 3B 60 
+
+========== ROUND 10 ==========
+
+After SubBytes:
+BA B1 5F A1 
+D9 38 67 8B 
+C4 60 3A 12 
+C6 D3 E2 D0 
+
+After ShiftRows:
+BA B1 5F A1 
+38 67 8B D9 
+3A 12 C4 60 
+D0 C6 D3 E2 
+
+Round Key:
+D0 C9 E1 B6 
+14 EE 3F 63 
+F9 25 0C 0C 
+A8 89 C8 A6 
+
+After AddRoundKey:
+6A 78 BE 17 
+2C 89 B4 BA 
+C3 37 C8 6C 
+78 4F 1B 44 
+
+Final Ciphertext State:
+6A 78 BE 17 
+2C 89 B4 BA 
+C3 37 C8 6C 
+78 4F 1B 44 
+
+Ciphertext: 6A2CC3787889374FBEB4C81B17BA6C44
+Keystream           : 6A2CC3787889374FBEB4C81B17BA6C44
+Plaintext block     : 30C81C46A35CE411E5FBC1191A0A52EF
+
+========== BLOCK 4 ==========
+Counter             : F0F1F2F3F4F5F6F7F8F9FAFBFCFDFF02
+Ciphertext block    : 1E031DDA2FBE03D1792170A0F3009CEE
+Block length: 16
+
+================================
+AES-128 ENCRYPTION
+================================
+
+Initial State:
+F0 F4 F8 FC 
+F1 F5 F9 FD 
+F2 F6 FA FF 
+F3 F7 FB 02 
+
+KEY EXPANSION
+Round Key  0: 2B7E151628AED2A6ABF7158809CF4F3C
+Round Key  1: A0FAFE1788542CB123A339392A6C7605
+Round Key  2: F2C295F27A96B9435935807A7359F67F
+Round Key  3: 3D80477D4716FE3E1E237E446D7A883B
+Round Key  4: EF44A541A8525B7FB671253BDB0BAD00
+Round Key  5: D4D1C6F87C839D87CAF2B8BC11F915BC
+Round Key  6: 6D88A37A110B3EFDDBF98641CA0093FD
+Round Key  7: 4E54F70E5F5FC9F384A64FB24EA6DC4F
+Round Key  8: EAD27321B58DBAD2312BF5607F8D292F
+Round Key  9: AC7766F319FADC2128D12941575C006E
+Round Key 10: D014F9A8C9EE2589E13F0CC8B6630CA6
+
+========== ROUND 0 ==========
+
+Round Key:
+2B 28 AB 09 
+7E AE F7 CF 
+15 D2 15 4F 
+16 A6 88 3C 
+
+After AddRoundKey:
+DB DC 53 F5 
+8F 5B 0E 32 
+E7 24 EF B0 
+E5 51 73 3E 
+
+========== ROUND 1 ==========
+
+After SubBytes:
+B9 86 ED E6 
+73 39 AB 23 
+94 36 DF E7 
+D9 D1 8F B2 
+
+After ShiftRows:
+B9 86 ED E6 
+39 AB 23 73 
+DF E7 94 36 
+B2 D9 D1 8F 
+
+After MixColumns:
+4F CF E1 FB 
+03 20 DD D5 
+E8 88 95 73 
+49 74 22 71 
+
+Round Key:
+A0 88 23 2A 
+FA 54 A3 6C 
+FE 2C 39 76 
+17 B1 39 05 
+
+After AddRoundKey:
+EF 47 C2 D1 
+F9 74 7E B9 
+16 A4 AC 05 
+5E C5 1B 74 
+
+========== ROUND 2 ==========
+
+After SubBytes:
+DF A0 25 3E 
+99 92 F3 56 
+47 49 91 6B 
+58 A6 AF 92 
+
+After ShiftRows:
+DF A0 25 3E 
+92 F3 56 99 
+91 6B 47 49 
+92 58 A6 AF 
+
+After MixColumns:
+0B 66 51 2A 
+DA B8 E6 63 
+D9 6D 0C DF 
+46 D3 29 D7 
+
+Round Key:
+F2 7A 59 73 
+C2 96 35 59 
+95 B9 80 F6 
+F2 43 7A 7F 
+
+After AddRoundKey:
+F9 1C 08 59 
+18 2E D3 3A 
+4C D4 8C 29 
+B4 90 53 A8 
+
+========== ROUND 3 ==========
+
+After SubBytes:
+99 9C 30 CB 
+AD 31 66 80 
+29 48 64 A5 
+8D 60 ED C2 
+
+After ShiftRows:
+99 9C 30 CB 
+31 66 80 AD 
+64 A5 29 48 
+C2 8D 60 ED 
+
+After MixColumns:
+DC A1 B2 C4 
+95 29 30 BF 
+3D 27 42 DA 
+7A 7D 39 62 
+
+Round Key:
+3D 47 1E 6D 
+80 16 23 7A 
+47 FE 7E 88 
+7D 3E 44 3B 
+
+After AddRoundKey:
+E1 E6 AC A9 
+15 3F 13 C5 
+7A D9 3C 52 
+07 43 7D 59 
+
+========== ROUND 4 ==========
+
+After SubBytes:
+F8 8E 91 D3 
+59 75 7D A6 
+DA 35 EB 00 
+C5 1A FF CB 
+
+After ShiftRows:
+F8 8E 91 D3 
+75 7D A6 59 
+EB 00 DA 35 
+CB C5 1A FF 
+
+After MixColumns:
+54 45 08 9C 
+FF B1 A9 C1 
+06 A7 B6 FA 
+00 65 E0 E7 
+
+Round Key:
+EF A8 B6 DB 
+44 52 71 0B 
+A5 5B 25 AD 
+41 7F 3B 00 
+
+After AddRoundKey:
+BB ED BE 47 
+BB E3 D8 CA 
+A3 FC 93 57 
+41 1A DB E7 
+
+========== ROUND 5 ==========
+
+After SubBytes:
+EA 55 AE A0 
+EA 11 61 74 
+0A B0 DC 5B 
+83 A2 B9 94 
+
+After ShiftRows:
+EA 55 AE A0 
+11 61 74 EA 
+DC 5B 0A B0 
+94 83 A2 B9 
+
+After MixColumns:
+B4 D1 73 77 
+23 F9 FA 1D 
+FF 1C 33 E1 
+DB D8 C8 C8 
+
+Round Key:
+D4 7C CA 11 
+D1 83 F2 F9 
+C6 9D B8 15 
+F8 87 BC BC 
+
+After AddRoundKey:
+60 AD B9 66 
+F2 7A 08 E4 
+39 81 8B F4 
+23 5F 74 74 
+
+========== ROUND 6 ==========
+
+After SubBytes:
+D0 95 56 33 
+89 DA 30 69 
+12 0C 3D BF 
+26 CF 92 92 
+
+After ShiftRows:
+D0 95 56 33 
+DA 30 69 89 
+3D BF 12 0C 
+92 26 CF 92 
+
+After MixColumns:
+61 F8 CA 78 
+AA 09 7D BC 
+DD AA 51 0F 
+B3 67 04 EF 
+
+Round Key:
+6D 11 DB CA 
+88 0B F9 00 
+A3 3E 86 93 
+7A FD 41 FD 
+
+After AddRoundKey:
+0C E9 11 B2 
+22 02 84 BC 
+7E 94 D7 9C 
+C9 9A 45 12 
+
+========== ROUND 7 ==========
+
+After SubBytes:
+FE 1E 82 37 
+93 77 5F 65 
+F3 22 0E DE 
+DD B8 6E C9 
+
+After ShiftRows:
+FE 1E 82 37 
+77 5F 65 93 
+0E DE F3 22 
+C9 DD B8 6E 
+
+After MixColumns:
+B9 DE FB 8C 
+CB 04 FE 02 
+D5 9A C9 52 
+E9 02 60 34 
+
+Round Key:
+4E 5F 84 4E 
+54 5F A6 A6 
+F7 C9 4F DC 
+0E F3 B2 4F 
+
+After AddRoundKey:
+F7 81 7F C2 
+9F 5B 58 A4 
+22 53 86 8E 
+E7 F1 D2 7B 
+
+========== ROUND 8 ==========
+
+After SubBytes:
+68 0C D2 25 
+DB 39 6A 49 
+93 ED 44 19 
+94 A1 B5 21 
+
+After ShiftRows:
+68 0C D2 25 
+39 6A 49 DB 
+44 19 93 ED 
+21 94 A1 B5 
+
+After MixColumns:
+FE 2B 56 64 
+F7 67 4F 11 
+BA F3 5E FB 
+87 54 EE 28 
+
+Round Key:
+EA B5 31 7F 
+D2 8D 2B 8D 
+73 BA F5 29 
+21 D2 60 2F 
+
+After AddRoundKey:
+14 9E 67 1B 
+25 EA 64 9C 
+C9 49 AB D2 
+A6 86 8E 07 
+
+========== ROUND 9 ==========
+
+After SubBytes:
+FA 0B 85 AF 
+3F 87 43 DE 
+DD 3B 62 B5 
+24 44 19 C5 
+
+After ShiftRows:
+FA 0B 85 AF 
+87 43 DE 3F 
+62 B5 DD 3B 
+C5 24 44 19 
+
+After MixColumns:
+DA 42 F1 26 
+8C 6D 1A 85 
+ED 55 36 CD 
+61 A3 1F DC 
+
+Round Key:
+AC 19 28 57 
+77 FA D1 5C 
+66 DC 29 00 
+F3 21 41 6E 
+
+After AddRoundKey:
+76 5B D9 71 
+FB 97 CB D9 
+8B 89 1F CD 
+92 82 5E B2 
+
+========== ROUND 10 ==========
+
+After SubBytes:
+38 39 35 A3 
+0F 88 1F 35 
+3D A7 C0 BD 
+4F 13 58 37 
+
+After ShiftRows:
+38 39 35 A3 
+88 1F 35 0F 
+C0 BD 3D A7 
+37 4F 13 58 
+
+Round Key:
+D0 C9 E1 B6 
+14 EE 3F 63 
+F9 25 0C 0C 
+A8 89 C8 A6 
+
+After AddRoundKey:
+E8 F0 D4 15 
+9C F1 0A 6C 
+39 98 31 AB 
+9F C6 DB FE 
+
+Final Ciphertext State:
+E8 F0 D4 15 
+9C F1 0A 6C 
+39 98 31 AB 
+9F C6 DB FE 
+
+Ciphertext: E89C399FF0F198C6D40A31DB156CABFE
+Keystream           : E89C399FF0F198C6D40A31DB156CABFE
+Plaintext block     : F69F2445DF4F9B17AD2B417BE66C3710
+
+CTR PROCESSING RESULT
+Recovered plaintext : 6BC1BEE22E409F96E93D7E117393172AAE2D8A571E03AC9C9EB76FAC45AF8E5130C81C46A35CE411E5FBC1191A0A52EFF69F2445DF4F9B17AD2B417BE66C3710
+Output length: 64
+NIST CTR Decryption: PASS
+
+================================
+TEST 5: ARBITRARY TEXT
+================================
+Original text: Hello AES-128 CTR Mode! Ly thuyet mat ma.
+Original length: 41
+Ciphertext length: 41
+Ciphertext: A4E9B31FF7403DF5A1FF2747D2BEE2B0640B31530316704354D957A394250ACB1E0CAE190CA95A2E90
+Recovered text: Hello AES-128 CTR Mode! Ly thuyet mat ma.
+Arbitrary Text Test: PASS
+
+================================
+TEST 6: DIFFERENT INPUT LENGTHS
+================================
+Input:   0 | Ciphertext:   0 | Recovered:   0 | PASS
+Input:   1 | Ciphertext:   1 | Recovered:   1 | PASS
+Input:   5 | Ciphertext:   5 | Recovered:   5 | PASS
+Input:  15 | Ciphertext:  15 | Recovered:  15 | PASS
+Input:  16 | Ciphertext:  16 | Recovered:  16 | PASS
+Input:  17 | Ciphertext:  17 | Recovered:  17 | PASS
+Input:  31 | Ciphertext:  31 | Recovered:  31 | PASS
+Input:  32 | Ciphertext:  32 | Recovered:  32 | PASS
+Input:  33 | Ciphertext:  33 | Recovered:  33 | PASS
+Input:  64 | Ciphertext:  64 | Recovered:  64 | PASS
+Input: 100 | Ciphertext: 100 | Recovered: 100 | PASS
+Input: 200 | Ciphertext: 200 | Recovered: 200 | PASS
+
+================================
+TEST 7: PARTIAL BLOCK
+================================
+Partial Block Test: PASS
+
+================================
+TEST 8: INVALID CAPACITY
+================================
+Insufficient Capacity: PASS
+
+================================
+TEST 9: COUNTER OVERFLOW
+================================
+Last Valid Counter: PASS
+Counter Overflow Detection: PASS
+Counter Wrap Detection: PASS
+
+================================
+ALL AES-CTR TESTS PASSED
+================================

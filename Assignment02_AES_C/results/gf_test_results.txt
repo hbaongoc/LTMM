@@ -1,0 +1,10 @@
+﻿================================
+GF(2^8) TEST
+================================
+57 XOR 83 = D4
+xtime(57) = AE
+57 * 83 = C1
+Inverse(11) = B4
+11 * B4 = 01
+All 255 nonzero inverses: PASS
+ALL GF TESTS PASSED

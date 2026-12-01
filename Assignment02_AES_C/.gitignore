@@ -1,0 +1,10 @@
+# Executable files
+*.exe
+*.out
+
+# Object files
+*.o
+*.obj
+
+# Build directory
+build/

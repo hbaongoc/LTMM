@@ -1,0 +1,150 @@
+﻿================================
+AES TRANSFORMATIONS TEST
+================================
+
+State Conversion:
+00 04 08 0C 
+01 05 09 0D 
+02 06 0A 0E 
+03 07 0B 0F 
+State conversion: PASS
+
+Before SubBytes:
+00 00 00 00 
+00 00 00 00 
+00 00 00 11 
+00 00 00 11 
+
+After SubBytes:
+63 63 63 63 
+63 63 63 63 
+63 63 63 82 
+63 63 63 82 
+SubBytes: PASS
+
+After InvSubBytes:
+00 00 00 00 
+00 00 00 00 
+00 00 00 11 
+00 00 00 11 
+InvSubBytes: PASS
+
+Before ShiftRows:
+00 04 08 0C 
+01 05 09 0D 
+02 06 0A 0E 
+03 07 0B 0F 
+
+After ShiftRows:
+00 04 08 0C 
+05 09 0D 01 
+0A 0E 02 06 
+0F 03 07 0B 
+ShiftRows: PASS
+
+After InvShiftRows:
+00 04 08 0C 
+01 05 09 0D 
+02 06 0A 0E 
+03 07 0B 0F 
+InvShiftRows: PASS
+
+Class Example - After SubBytes:
+63 63 63 63 
+63 63 63 63 
+63 63 63 82 
+63 63 63 82 
+
+Class Example - After ShiftRows:
+63 63 63 63 
+63 63 63 63 
+63 82 63 63 
+82 63 63 63 
+Class Example ShiftRows: PASS
+
+Before MixColumns:
+DB F2 01 C6 
+13 0A 01 C6 
+53 22 01 C6 
+45 5C 01 C6 
+
+After MixColumns:
+8E 9F 01 C6 
+4D DC 01 C6 
+A1 58 01 C6 
+BC 9D 01 C6 
+MixColumns: PASS
+
+After InvMixColumns:
+DB F2 01 C6 
+13 0A 01 C6 
+53 22 01 C6 
+45 5C 01 C6 
+InvMixColumns: PASS
+
+Class Example - Before MixColumns:
+63 63 63 63 
+63 63 63 63 
+63 82 63 63 
+82 63 63 63 
+
+Class Example - After MixColumns:
+82 82 63 63 
+82 5B 63 63 
+5B BA 63 63 
+BA 82 63 63 
+Class Example MixColumns: PASS
+
+Recovered Initial State:
+00 00 00 00 
+00 00 00 00 
+00 00 00 11 
+00 00 00 11 
+Combined Inverse Transformations: PASS
+
+Before AddRoundKey:
+00 44 88 CC 
+11 55 99 DD 
+22 66 AA EE 
+33 77 BB FF 
+
+Round Key:
+00 04 08 0C 
+01 05 09 0D 
+02 06 0A 0E 
+03 07 0B 0F 
+
+After AddRoundKey:
+00 40 80 C0 
+10 50 90 D0 
+20 60 A0 E0 
+30 70 B0 F0 
+AddRoundKey: PASS
+
+Recovered State:
+00 44 88 CC 
+11 55 99 DD 
+22 66 AA EE 
+33 77 BB FF 
+Inverse AddRoundKey: PASS
+
+Class Example - Initial State:
+00 00 00 00 
+00 00 00 00 
+00 00 00 11 
+00 00 00 11 
+
+Class Example - Round Key 0:
+00 00 00 00 
+00 00 00 00 
+00 00 00 00 
+00 00 00 00 
+
+Class Example - After AddRoundKey:
+00 00 00 00 
+00 00 00 00 
+00 00 00 11 
+00 00 00 11 
+Class Example AddRoundKey: PASS
+
+ALL TRANSFORMATION TESTS PASSED
